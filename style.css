@@ -1,0 +1,13 @@
+.btn.meu-botao {
+  background-color: #e3f2fd;
+  border-color: black;
+  color: black;
+}
+
+.btn.meu-botao:hover{
+    background-color: #6989a0;
+}
+
+.card:hover{
+    transform: scale(1.05); 
+}
